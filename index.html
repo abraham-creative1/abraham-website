@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ABRAHAM - Creative digital services and products">
+<title>ABRAHAM | Create. Sell. Grow.</title>
+<style>
+:root{--navy:#101b35;--gold:#e8c66d;--ink:#172033;--muted:#647087;--paper:#f5f7fb;--white:#fff}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,"Noto Sans Ethiopic",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:2}
+.brand{font-size:1.25rem;font-weight:800;letter-spacing:2px;color:var(--gold)}
+button,a{font:inherit} button{border:0;border-radius:12px;padding:10px 15px;cursor:pointer;font-weight:700}
+.lang{background:#293957;color:white;border:1px solid #52617b}
+.hero{background:linear-gradient(135deg,#101b35,#263e66);color:white;padding:70px 6% 62px}
+.hero h1{font-size:clamp(2rem,6vw,3.7rem);line-height:1.12;margin:0 0 15px}
+.hero p{max-width:650px;color:#dce4f2;font-size:1.05rem}
+.gold{color:var(--gold)} .cta{display:inline-block;background:var(--gold);color:#101b35;text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:800;margin-top:12px}
+main{max-width:1050px;margin:auto;padding:36px 5%}
+h2{font-size:1.7rem;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:white;border:1px solid #e4e8f0;border-radius:18px;padding:20px;box-shadow:0 5px 20px #1720330a}
+.emoji{font-size:2rem}.card h3{margin:8px 0 5px}.muted{color:var(--muted)}
+section{margin:0 0 42px}
+.steps{background:#fff;border-radius:18px;padding:22px;border:1px solid #e4e8f0}
+footer{background:var(--navy);color:#dce4f2;text-align:center;padding:25px 5%;margin-top:30px}
+.notice{background:#fff7df;border:1px solid #f0d78c;padding:14px;border-radius:12px;color:#624b12}
+.small{font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand">ABRAHAM</div><button class="lang" id="langBtn" type="button">English</button></header>
+<div class="hero">
+  <h1 id="headline">ሀሳብህን ወደ ፈጠራ ቀይር።</h1>
+  <p id="intro">የዲዛይን፣ የቪዲዮ ኤዲቲንግ እና ዲጂታል ምርቶች አገልግሎቶች።</p>
+  <a class="cta" href="#services" id="cta">አገልግሎቶችን ተመልከት</a>
+</div>
+<main>
+<section id="services">
+<h2 id="servicesTitle">አገልግሎቶቻችን</h2>
+<div class="grid">
+  <article class="card"><div class="emoji">🎨</div><h3 id="s1">ግራፊክ ዲዛይን</h3><p class="muted" id="d1">ፖስተር፣ ሎጎ እና የማህበራዊ ሚዲያ ዲዛይን።</p></article>
+  <article class="card"><div class="emoji">🎬</div><h3 id="s2">ቪዲዮ ኤዲቲንግ</h3><p class="muted" id="d2">አጭር ቪዲዮዎችን ማስተካከል።</p></article>
+  <article class="card"><div class="emoji">📣</div><h3 id="s3">ማስታወቂያ</h3><p class="muted" id="d3">የንግድ ማስታወቂያ ይዘት ማዘጋጀት።</p></article>
+  <article class="card"><div class="emoji">📁</div><h3 id="s4">ዲጂታል ምርቶች</h3><p class="muted" id="d4">ቴምፕሌቶችና ሊወርዱ የሚችሉ ፋይሎች።</p></article>
+</div>
+</section>
+<section>
+<h2 id="howTitle">እንዴት ይሰራል?</h2>
+<div class="steps">
+<p id="step1">1. የሚፈልጉትን አገልግሎት ይምረጡ።</p>
+<p id="step2">2. የሥራውን ዝርዝር እና ዋጋ በቅድሚያ ያረጋግጡ።</p>
+<p id="step3">3. የክፍያ ዝርዝር ከተረጋገጠ በኋላ ይላካል።</p>
+</div>
+</section>
+<section>
+<h2 id="paymentTitle">የክፍያ አማራጮች</h2>
+<div class="grid">
+  <div class="card"><h3>Telebirr</h3><p class="muted" id="pay1">የነጋዴ ምዝገባ ከተጠናቀቀ በኋላ ይነቃል።</p></div>
+  <div class="card"><h3>CBE</h3><p class="muted" id="pay2">የነጋዴ ምዝገባ ከተጠናቀቀ በኋላ ይነቃል።</p></div>
+</div>
+<p class="notice small" id="warning">ይህ የመጀመሪያ የድረ-ገጽ ናሙና ነው። እውነተኛ ክፍያ ገና አልተገናኘም። የPIN፣ የይለፍ ቃል ወይም የባንክ ዝርዝር በዚህ ገጽ ላይ አታስገቡ።</p>
+</section>
+</main>
+<footer><strong>ABRAHAM</strong><br><span id="footerText">Create • Sell • Grow</span><p class="small">© <span id="year"></span> ABRAHAM</p></footer>
+<script>
+const translations={
+am:{headline:"ሀሳብህን ወደ ፈጠራ ቀይር።",intro:"የዲዛይን፣ የቪዲዮ ኤዲቲንግ እና ዲጂታል ምርቶች አገልግሎቶች።",cta:"አገልግሎቶችን ተመልከት",servicesTitle:"አገልግሎቶቻችን",s1:"ግራፊክ ዲዛይን",d1:"ፖስተር፣ ሎጎ እና የማህበራዊ ሚዲያ ዲዛይን።",s2:"ቪዲዮ ኤዲቲንግ",d2:"አጭር ቪዲዮዎችን ማስተካከል።",s3:"ማስታወቂያ",d3:"የንግድ ማስታወቂያ ይዘት ማዘጋጀት።",s4:"ዲጂታል ምርቶች",d4:"ቴምፕሌቶችና ሊወርዱ የሚችሉ ፋይሎች።",howTitle:"እንዴት ይሰራል?",step1:"1. የሚፈልጉትን አገልግሎት ይምረጡ።",step2:"2. የሥራውን ዝርዝር እና ዋጋ በቅድሚያ ያረጋግጡ።",step3:"3. የክፍያ ዝርዝር ከተረጋገጠ በኋላ ይላካል።",paymentTitle:"የክፍያ አማራጮች",pay1:"የነጋዴ ምዝገባ ከተጠናቀቀ በኋላ ይነቃል።",pay2:"የነጋዴ ምዝገባ ከተጠናቀቀ በኋላ ይነቃል።",warning:"ይህ የመጀመሪያ የድረ-ገጽ ናሙና ነው። እውነተኛ ክፍያ ገና አልተገናኘም። የPIN፣ የይለፍ ቃል ወይም የባንክ ዝርዝር በዚህ ገጽ ላይ አታስገቡ።",footerText:"ፍጠር • ሽጥ • አድግ"},
+en:{headline:"Turn your ideas into creativity.",intro:"Design, video editing and digital product services.",cta:"Explore services",servicesTitle:"Our Services",s1:"Graphic Design",d1:"Posters, logos and social media designs.",s2:"Video Editing",d2:"Editing short-form videos.",s3:"Advertising",d3:"Creating promotional content for businesses.",s4:"Digital Products",d4:"Templates and downloadable files.",howTitle:"How it works",step1:"1. Choose the service you need.",step2:"2. Confirm the project details and price first.",step3:"3. Payment instructions are shared after confirmation.",paymentTitle:"Payment Options",pay1:"Enabled after merchant registration is complete.",pay2:"Enabled after merchant registration is complete.",warning:"This is an initial website demo. Live payments are not connected yet. Never enter your PIN, password or bank credentials on this page.",footerText:"Create • Sell • Grow"}
+};
+let lang="am";
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("langBtn").addEventListener("click",()=>{
+ lang=lang==="am"?"en":"am";
+ const t=translations[lang];
+ Object.keys(t).forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=t[id]});
+ document.getElementById("langBtn").textContent=lang==="am"?"English":"አማርኛ";
+ document.documentElement.lang=lang;
+});
+</script>
+</body>
+</html>
